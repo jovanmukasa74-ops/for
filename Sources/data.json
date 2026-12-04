@@ -1,0 +1,528 @@
+{
+ "lessons": [
+  {
+   "id": 1,
+   "title": "1. Beginner: What is Forex?",
+   "content": "Forex is the market where currencies are exchanged. It is open 24 hours a day, five days a week.\n\nParticipants include central banks, banks, companies, funds and individual traders."
+  },
+  {
+   "id": 2,
+   "title": "2. Beginner: Currency Pairs",
+   "content": "In EUR/USD, EUR is the base and USD is the quote.\n\nMajors include USD, e.g. EUR/USD, GBP/USD, USD/JPY. Crosses exclude USD, e.g. EUR/GBP. Exotics include a less traded currency and usually cost more."
+  },
+  {
+   "id": 3,
+   "title": "3. Beginner: Bid, Ask and Spread",
+   "content": "You sell at the bid and buy at the ask.\n\nThe spread is the difference. Brokers may also charge commission."
+  },
+  {
+   "id": 4,
+   "title": "4. Beginner: Buy and Sell",
+   "content": "Buy (go long) if you expect the pair to rise.\n\nSell (go short) if you expect it to fall."
+  },
+  {
+   "id": 5,
+   "title": "5. Beginner: Pips and Lots",
+   "content": "A pip is usually 0.0001, or 0.01 for JPY pairs.\n\nStandard lot 100,000 units, mini 10,000, micro 1,000.\n\nOn EUR/USD one pip is $10, $1 or $0.10 respectively."
+  },
+  {
+   "id": 6,
+   "title": "6. Beginner: Leverage and Margin",
+   "content": "Margin is the deposit held for a trade.\n\n0.10 lot EUR/USD at 1.1000 is worth $11,000. At 1:100 leverage the margin is $110.\n\nLeverage magnifies losses as much as profits. A margin call or stop out can close your trades."
+  },
+  {
+   "id": 7,
+   "title": "7. Beginner: Order Types",
+   "content": "Market order: trade now.\n\nBuy limit: buy below current price. Sell limit: sell above.\n\nBuy stop: buy above current price. Sell stop: sell below.\n\nStop loss, take profit and trailing stop manage an open trade."
+  },
+  {
+   "id": 8,
+   "title": "8. Beginner: Trading Sessions",
+   "content": "Main sessions are Sydney, Tokyo, London and New York.\n\nThe London and New York overlap is usually very active, roughly afternoon to evening in Uganda. Exact hours shift with daylight saving."
+  },
+  {
+   "id": 9,
+   "title": "9. Beginner: Choosing a Broker",
+   "content": "Check the licence directly with the regulator. In Uganda ask the Capital Markets Authority.\n\nCompare spreads, commission, swap fees and withdrawal rules.\n\nNever give anyone your password."
+  },
+  {
+   "id": 10,
+   "title": "10. Intermediate: Candlesticks",
+   "content": "Each candle shows open, high, low and close.\n\nDoji: open and close nearly equal, shows indecision.\n\nHammer: long lower wick after a fall.\n\nEngulfing: a body that covers the previous body.\n\nPatterns need context and often fail."
+  },
+  {
+   "id": 11,
+   "title": "11. Intermediate: Trends",
+   "content": "Uptrend: higher highs and higher lows.\n\nDowntrend: lower highs and lower lows.\n\nRange: price moves sideways."
+  },
+  {
+   "id": 12,
+   "title": "12. Intermediate: Support and Resistance",
+   "content": "Support is where falls have often stopped. Resistance is where rises have often stopped.\n\nA broken level may change role. Treat levels as zones."
+  },
+  {
+   "id": 13,
+   "title": "13. Intermediate: Chart Patterns",
+   "content": "Reversal: head and shoulders, double top, double bottom.\n\nContinuation: flags, pennants, triangles.\n\nWait for confirmation, and beware false breakouts."
+  },
+  {
+   "id": 14,
+   "title": "14. Intermediate: Moving Averages",
+   "content": "A simple moving average is the average of recent closes. An exponential one weights recent prices more.\n\nCommon periods are 20, 50 and 200. They lag price."
+  },
+  {
+   "id": 15,
+   "title": "15. Intermediate: RSI, MACD, Bollinger, ATR",
+   "content": "RSI: above 70 is called overbought, below 30 oversold. It can stay there in strong trends.\n\nMACD: shows momentum using two averages.\n\nBollinger Bands: show volatility around an average.\n\nATR: average size of price movement, useful for stop distance."
+  },
+  {
+   "id": 16,
+   "title": "16. Intermediate: Fibonacci",
+   "content": "Common retracement levels are 38.2, 50 and 61.8 percent.\n\nUse them with other evidence, not alone."
+  },
+  {
+   "id": 17,
+   "title": "17. Intermediate: Fundamental Analysis",
+   "content": "Watch interest rates, inflation, employment, GDP and central bank statements.\n\nMarkets react to the difference between results and expectations."
+  },
+  {
+   "id": 18,
+   "title": "18. Intermediate: Risk and Position Size",
+   "content": "Lots = money risked / (stop in pips x pip value per lot).\n\nExample: risk $100, stop 50 pips, $10 per pip: 100 / 500 = 0.20 lot."
+  },
+  {
+   "id": 19,
+   "title": "19. Intermediate: Reward to Risk",
+   "content": "Risking 20 pips to gain 40 is 1:2.\n\nBefore costs, 1:2 breaks even at a win rate of about 33 percent."
+  },
+  {
+   "id": 20,
+   "title": "20. Advanced: Multiple Time Frames",
+   "content": "Use a higher chart for direction, such as daily.\n\nUse a middle chart for the setup and a lower chart for entry."
+  },
+  {
+   "id": 21,
+   "title": "21. Advanced: Price Action and Market Structure",
+   "content": "Study swing highs and lows, breaks of structure and retests.\n\nIdeas such as supply and demand zones or liquidity sweeps are interpretations. Test them."
+  },
+  {
+   "id": 22,
+   "title": "22. Advanced: Strategies",
+   "content": "Trend following: trade pullbacks in a trend.\n\nBreakout: trade a move out of a range.\n\nRange: buy near support, sell near resistance.\n\nStyles: scalping, day, swing and position trading."
+  },
+  {
+   "id": 23,
+   "title": "23. Advanced: Correlation",
+   "content": "EUR/USD and GBP/USD often move together. USD/CHF often moves opposite to EUR/USD.\n\nSeveral related trades can multiply your risk. Correlations change."
+  },
+  {
+   "id": 24,
+   "title": "24. Advanced: Swaps and Carry",
+   "content": "Holding overnight may earn or cost swap.\n\nCarry trades seek interest differences but can lose heavily when exchange rates move."
+  },
+  {
+   "id": 25,
+   "title": "25. Advanced: Intermarket and Sentiment",
+   "content": "Gold, oil, bond yields and shares can relate to currencies.\n\nThe COT report shows futures positioning, with a delay."
+  },
+  {
+   "id": 26,
+   "title": "26. Expert: Trading Plan",
+   "content": "Write down pairs, times, entry rules, stop, target, risk per trade and daily loss limit.\n\nFollow it the same way every time."
+  },
+  {
+   "id": 27,
+   "title": "27. Expert: Backtesting and Forward Testing",
+   "content": "Test rules on past data, including spread and slippage. Collect many trades, for example 100 or more.\n\nAvoid overfitting. Then test on demo with new data."
+  },
+  {
+   "id": 28,
+   "title": "28. Expert: Expectancy",
+   "content": "Expectancy = (win rate x average win) - (loss rate x average loss).\n\nExample: 40 percent wins of 2R and 60 percent losses of 1R gives +0.2R per trade. R is the amount risked."
+  },
+  {
+   "id": 29,
+   "title": "29. Expert: Drawdown",
+   "content": "A 20 percent loss needs a 25 percent gain to recover. A 50 percent loss needs 100 percent.\n\nReduce risk during losing periods."
+  },
+  {
+   "id": 30,
+   "title": "30. Expert: Journal and Review",
+   "content": "Record date, pair, reason, entry, exit, result, screenshot and emotion.\n\nReview weekly and find repeated mistakes."
+  },
+  {
+   "id": 31,
+   "title": "31. Expert: Psychology",
+   "content": "Control fear, greed, revenge trading and overtrading.\n\nStop for the day when your loss limit is reached."
+  },
+  {
+   "id": 32,
+   "title": "32. Expert: Automated Trading",
+   "content": "MetaTrader robots are written in MQL4 or MQL5.\n\nTest carefully. Be very suspicious of robots sold with guaranteed profits."
+  },
+  {
+   "id": 33,
+   "title": "33. Expert: Funded Accounts, Tax and Records",
+   "content": "Prop firm challenges charge fees and have strict rules. Many people fail them.\n\nKeep records and ask the Uganda Revenue Authority or a tax adviser what you owe."
+  },
+  {
+   "id": 34,
+   "title": "34. Avoiding Scams",
+   "content": "Warning signs: guaranteed returns, pressure to deposit, account managers asking for money, and blocked withdrawals."
+  },
+  {
+   "id": 35,
+   "title": "35. How to Use This System",
+   "content": "Study one lesson at a time, then take its quiz. Use the Pip Calculator.\n\nPractise with 0.01 lots with SL and TP set. Prices here are random, not real."
+  },
+  {
+   "id": 36,
+   "title": "36. Apps and a Study Roadmap",
+   "content": "Apps: BabyPips (course), TradingView (charts, paper trading), MetaTrader 4 or 5 (demo), Forex Factory (calendar).\n\nMonth 1: beginner lessons. Months 2 and 3: charts and risk. Months 4 to 6: one strategy, backtest and demo.\n\nGo live only if results are consistent, with money you can afford to lose. This is a guide, not a promise of success."
+  }
+ ],
+ "questions": [
+  {
+   "id": 1,
+   "lessonId": 1,
+   "question": "How long is forex open each week?",
+   "a": "24 hours, five days",
+   "b": "8 hours daily",
+   "c": "Weekends only",
+   "answer": "A"
+  },
+  {
+   "id": 2,
+   "lessonId": 2,
+   "question": "In EUR/USD, which is the base currency?",
+   "a": "EUR",
+   "b": "USD",
+   "c": "Both",
+   "answer": "A"
+  },
+  {
+   "id": 3,
+   "lessonId": 3,
+   "question": "The spread is the difference between",
+   "a": "Profit and loss",
+   "b": "Bid and ask",
+   "c": "Two accounts",
+   "answer": "B"
+  },
+  {
+   "id": 4,
+   "lessonId": 4,
+   "question": "If you expect the price to fall, you should",
+   "a": "Sell",
+   "b": "Buy",
+   "c": "Increase leverage",
+   "answer": "A"
+  },
+  {
+   "id": 5,
+   "lessonId": 5,
+   "question": "What is a pip on EUR/USD?",
+   "a": "0.01",
+   "b": "0.0001",
+   "c": "1.0",
+   "answer": "B"
+  },
+  {
+   "id": 6,
+   "lessonId": 5,
+   "question": "How many units are in a standard lot?",
+   "a": "1,000",
+   "b": "10,000",
+   "c": "100,000",
+   "answer": "C"
+  },
+  {
+   "id": 7,
+   "lessonId": 6,
+   "question": "Leverage increases",
+   "a": "Profits only",
+   "b": "Profits and losses",
+   "c": "Nothing",
+   "answer": "B"
+  },
+  {
+   "id": 8,
+   "lessonId": 7,
+   "question": "What does a stop loss do?",
+   "a": "Guarantees profit",
+   "b": "Increases leverage",
+   "c": "Closes a losing trade at a set level",
+   "answer": "C"
+  },
+  {
+   "id": 9,
+   "lessonId": 7,
+   "question": "A buy limit is placed",
+   "a": "Above current price",
+   "b": "At any price",
+   "c": "Below current price",
+   "answer": "C"
+  },
+  {
+   "id": 10,
+   "lessonId": 8,
+   "question": "Which period is usually very active?",
+   "a": "Weekend",
+   "b": "Late Sydney only",
+   "c": "London and New York overlap",
+   "answer": "C"
+  },
+  {
+   "id": 11,
+   "lessonId": 9,
+   "question": "How should you check a broker's licence?",
+   "a": "Directly with the regulator",
+   "b": "Trust its advert",
+   "c": "Ask its salesperson",
+   "answer": "A"
+  },
+  {
+   "id": 12,
+   "lessonId": 10,
+   "question": "A doji shows",
+   "a": "Strong buying",
+   "b": "Indecision",
+   "c": "Guaranteed reversal",
+   "answer": "B"
+  },
+  {
+   "id": 13,
+   "lessonId": 11,
+   "question": "Higher highs and higher lows show",
+   "a": "A downtrend",
+   "b": "An uptrend",
+   "c": "No movement",
+   "answer": "B"
+  },
+  {
+   "id": 14,
+   "lessonId": 12,
+   "question": "Support is where",
+   "a": "A falling price has often stopped",
+   "b": "A rising price has often stopped",
+   "c": "The broker helps you",
+   "answer": "A"
+  },
+  {
+   "id": 15,
+   "lessonId": 13,
+   "question": "A flag is usually called a",
+   "a": "Reversal pattern",
+   "b": "News report",
+   "c": "Continuation pattern",
+   "answer": "C"
+  },
+  {
+   "id": 16,
+   "lessonId": 14,
+   "question": "Moving averages",
+   "a": "Lag price",
+   "b": "Predict exactly",
+   "c": "Remove risk",
+   "answer": "A"
+  },
+  {
+   "id": 17,
+   "lessonId": 15,
+   "question": "RSI above 70 is called",
+   "a": "Oversold",
+   "b": "Overbought",
+   "c": "Closed",
+   "answer": "B"
+  },
+  {
+   "id": 18,
+   "lessonId": 16,
+   "question": "Which is a common Fibonacci retracement?",
+   "a": "15 percent",
+   "b": "90 percent",
+   "c": "61.8 percent",
+   "answer": "C"
+  },
+  {
+   "id": 19,
+   "lessonId": 17,
+   "question": "Markets mostly react to results compared with",
+   "a": "Expectations",
+   "b": "The weather",
+   "c": "Your entry price",
+   "answer": "A"
+  },
+  {
+   "id": 20,
+   "lessonId": 18,
+   "question": "Risk $100, stop 50 pips, $10 per pip per lot. Lot size?",
+   "a": "2.00",
+   "b": "0.20",
+   "c": "0.02",
+   "answer": "B"
+  },
+  {
+   "id": 21,
+   "lessonId": 19,
+   "question": "Risking 20 pips to gain 40 is",
+   "a": "2:1 risk",
+   "b": "1:2 risk to reward",
+   "c": "1:4",
+   "answer": "B"
+  },
+  {
+   "id": 22,
+   "lessonId": 20,
+   "question": "A higher time frame is mainly used for",
+   "a": "Exact entry",
+   "b": "Paying fees",
+   "c": "Direction",
+   "answer": "C"
+  },
+  {
+   "id": 23,
+   "lessonId": 21,
+   "question": "Supply and demand zones should be",
+   "a": "Tested",
+   "b": "Always trusted",
+   "c": "Never studied",
+   "answer": "A"
+  },
+  {
+   "id": 24,
+   "lessonId": 22,
+   "question": "Range trading usually means",
+   "a": "Buying breakouts only",
+   "b": "Buying near support, selling near resistance",
+   "c": "Never using stops",
+   "answer": "B"
+  },
+  {
+   "id": 25,
+   "lessonId": 23,
+   "question": "Several correlated trades can",
+   "a": "Remove risk",
+   "b": "Fix spreads",
+   "c": "Multiply risk",
+   "answer": "C"
+  },
+  {
+   "id": 26,
+   "lessonId": 24,
+   "question": "A swap applies when you",
+   "a": "Hold a trade overnight",
+   "b": "Open the app",
+   "c": "Read a chart",
+   "answer": "A"
+  },
+  {
+   "id": 27,
+   "lessonId": 25,
+   "question": "The COT report is",
+   "a": "Live to the second",
+   "b": "Published with a delay",
+   "c": "A broker licence",
+   "answer": "B"
+  },
+  {
+   "id": 28,
+   "lessonId": 26,
+   "question": "A trading plan should include",
+   "a": "Only profit hopes",
+   "b": "Friends' tips",
+   "c": "Risk per trade and loss limit",
+   "answer": "C"
+  },
+  {
+   "id": 29,
+   "lessonId": 27,
+   "question": "Overfitting means",
+   "a": "Rules tuned too closely to past data",
+   "b": "Trading too large",
+   "c": "Paying high spread",
+   "answer": "A"
+  },
+  {
+   "id": 30,
+   "lessonId": 28,
+   "question": "Win 40% at 2R, lose 60% at 1R. Expectancy?",
+   "a": "-0.2R",
+   "b": "+0.2R",
+   "c": "+0.8R",
+   "answer": "B"
+  },
+  {
+   "id": 31,
+   "lessonId": 29,
+   "question": "A 50 percent loss needs what gain to recover?",
+   "a": "100 percent",
+   "b": "50 percent",
+   "c": "75 percent",
+   "answer": "A"
+  },
+  {
+   "id": 32,
+   "lessonId": 30,
+   "question": "A journal helps you",
+   "a": "Find repeated mistakes",
+   "b": "Control the market",
+   "c": "Avoid all losses",
+   "answer": "A"
+  },
+  {
+   "id": 33,
+   "lessonId": 31,
+   "question": "After a loss you should",
+   "a": "Follow your plan",
+   "b": "Double your lot size",
+   "c": "Remove your stop loss",
+   "answer": "A"
+  },
+  {
+   "id": 34,
+   "lessonId": 32,
+   "question": "A robot promising guaranteed profit is",
+   "a": "Safe",
+   "b": "Very suspicious",
+   "c": "Required",
+   "answer": "B"
+  },
+  {
+   "id": 35,
+   "lessonId": 33,
+   "question": "Prop firm challenges",
+   "a": "Are always free",
+   "b": "Cannot be failed",
+   "c": "Charge fees and have strict rules",
+   "answer": "C"
+  },
+  {
+   "id": 36,
+   "lessonId": 34,
+   "question": "Which is a scam warning sign?",
+   "a": "Guaranteed returns",
+   "b": "Clear risk warning",
+   "c": "Verified licence",
+   "answer": "A"
+  },
+  {
+   "id": 37,
+   "lessonId": 35,
+   "question": "Prices in this system are",
+   "a": "Live market prices",
+   "b": "Random practice prices",
+   "c": "Bank prices",
+   "answer": "B"
+  },
+  {
+   "id": 38,
+   "lessonId": 36,
+   "question": "When should you consider going live?",
+   "a": "After one lesson",
+   "b": "After one lucky trade",
+   "c": "After consistent demo results",
+   "answer": "C"
+  }
+ ]
+}
